@@ -1,9 +1,11 @@
+
+
 # Technical-Sharing
 分享实际工作的经验，面试常见题型和套路。
 ```
-If you have an apple and I have an apple,and we exchange apples,we both still only have one apple.
+If you have an apple and I have an apple, and we exchange apples, we both still only have one apple.
 
-But if you have an idea and I have an idea,and we exchange ideas,we each now have two ideas.
+But if you have an idea and I have an idea, and we exchange ideas, we each now have two ideas.
 ```
 
 ## 项目描述
@@ -36,4 +38,3 @@ But if you have an idea and I have an idea,and we exchange ideas,we each now hav
 * [Go函数式编程](./theory/language/Go函数式编程.md)
 * [Go并发原语](./theory/language/Go并发原语.md)
 * [Go并发模型](./theory/language/Go并发模型.md)
-  
